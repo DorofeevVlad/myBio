@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="485" viewBox="0 0 800 485" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".25" cy=".15" r="1"><stop stop-color="#493452"/><stop offset=".55" stop-color="#2e203c"/><stop offset="1" stop-color="#1b1225"/></radialGradient>
+    <linearGradient id="metal" x1="208" y1="247" x2="641" y2="616" gradientUnits="userSpaceOnUse"><stop stop-color="#e3c6ff"/><stop offset=".24" stop-color="#b080d7"/><stop offset=".46" stop-color="#f1e1ff"/><stop offset=".57" stop-color="#724a8d"/><stop offset=".76" stop-color="#d6b3f3"/><stop offset="1" stop-color="#9a67c0"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" stroke="#dfc1f4" stroke-opacity=".07"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v485H0z"/><path fill="url(#grid)" d="M0 0h800v485H0z"/>
+  <g stroke="#bf94dd" stroke-opacity=".12"><circle cx="428" cy="246" r="281"/><circle cx="428" cy="246" r="206"/><path d="M0 246h800M428 0v485" stroke-dasharray="3 10"/></g>
+  <g transform="translate(142 -65) scale(.73)">
+    <g transform="translate(400 430) rotate(-13) translate(-400 -430)">
+      <path d="M240 228h140c147 0 221 80 221 204S527 637 380 637H240V228Zm107 95v219h37c72 0 111-37 111-110s-39-109-111-109h-37Z" fill="#66417c" transform="translate(14 16)"/>
+      <path d="M240 228h140c147 0 221 80 221 204S527 637 380 637H240V228Zm107 95v219h37c72 0 111-37 111-110s-39-109-111-109h-37Z" fill="url(#metal)" stroke="#cca5e8" stroke-width="2"/>
+      <path d="M245 233h134c142 0 217 77 217 199" stroke="#f6eaff" stroke-opacity=".65" stroke-width="2"/>
+    </g>
+    <g transform="rotate(-27 400 440)"><ellipse cx="400" cy="440" rx="395" ry="115" stroke="#e5ccfa" stroke-opacity=".45" stroke-width="1.5"/><circle cx="788" cy="461" r="7" fill="#bf8cf5"/></g>
+  </g>
+  <path d="M144 156v24m-12-12h24M664 332v17m-8.5-8.5h17" stroke="#e0c6f0" stroke-opacity=".6"/>
+</svg>

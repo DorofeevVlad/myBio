@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151119">
+    <meta name="description" content="Dorofeev – мои соцсети, контент и способы связаться. Всё важное в одном месте.">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Dorofeev – все ссылки">
+    <meta property="og:description" content="Мои соцсети и всё самое важное в одном месте.">
+    <title>Dorofeev – все ссылки</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.config.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#profile" aria-label="К профилю Dorofeev">d<span>.</span></a>
+        <span class="header-note">ЛИЧНОЕ ПРОСТРАНСТВО</span>
+        <button class="icon-button share-button" type="button" aria-label="Поделиться страницей" title="Поделиться страницей">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg>
+        </button>
+      </header>
+
+      <main class="main-layout" id="profile">
+        <section class="profile" aria-labelledby="profile-name">
+          <div class="profile-cover">
+            <picture><source media="(max-width: 760px)" srcset="assets/cover-mobile.svg"><img class="cover-art" src="assets/cover.svg" width="800" height="880" alt="" fetchpriority="high"></picture>
+            <img class="custom-cover" id="custom-cover" alt="" hidden>
+            <div class="cover-topline"><span>DOROFEEV</span><span>PERSONAL SPACE</span></div>
+            <div class="cover-caption"><span>НЕМНОГО БОЛЬШЕ.<br>НЕМНОГО БЛИЖЕ.</span><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke="currentColor" stroke-width="2"/></svg></div>
+          </div>
+          <div class="profile-details">
+            <div class="avatar" id="avatar" aria-hidden="true"><span id="avatar-letter">D</span></div>
+            <p class="profile-handle" id="profile-handle">@dorofeev</p>
+            <h1 id="profile-name">Dorofeev<span class="name-dot">.</span></h1>
+            <p class="profile-bio" id="profile-bio">Здесь чуть больше меня.<br>Рад, что ты заглянул.</p>
+            <div class="profile-signature"><span class="signature-line"></span><span>ДОБРО ПОЖАЛОВАТЬ В МОЙ МИР</span></div>
+          </div>
+        </section>
+
+        <section class="links-section" aria-labelledby="links-heading">
+          <div class="section-intro">
+            <p class="eyebrow"><span class="mini-star" aria-hidden="true">✳</span> ОСТАЁМСЯ НА СВЯЗИ</p>
+            <h2 id="links-heading">Все мои ссылки.<br><span>Одно место.</span></h2>
+            <p class="intro-copy" id="intro-copy">Соцсети, контент и немного личного.<br>Выбирай, где увидимся.</p>
+          </div>
+          <nav class="profile-links" id="profile-links" aria-label="Мои профили"></nav>
+          <section class="contact-section" aria-labelledby="contact-heading">
+            <div><h3 id="contact-heading">Есть что обсудить?</h3><p id="contact-description">Идеи, предложения или просто привет.</p></div>
+            <button class="contact-button" id="contact-button" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m4 7 8 6 8-6"/></svg><span id="contact-label">Написать мне</span></button>
+          </section>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span id="footer-name">© Dorofeev</span><span>Спасибо, что ты здесь<span class="footer-star" aria-hidden="true">✳</span></span></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+      <div class="dialog-heading"><h2 id="share-title">Поделиться страницей</h2><button class="icon-button" id="close-share" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+      <p id="share-description">Скопируй ссылку и отправь тому, с кем хочешь поделиться.</p>
+      <label class="sr-only" for="share-url">Адрес страницы</label>
+      <input id="share-url" type="text" readonly>
+      <button class="copy-button" id="copy-link" type="button">Скопировать ссылку</button>
+    </dialog>
+    <noscript><p class="noscript-note">Для отображения ссылок включите JavaScript в браузере.</p></noscript>
+  </body>
+</html>

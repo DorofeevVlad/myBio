@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="880" viewBox="0 0 800 880" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".25" cy=".2" r="1"><stop stop-color="#493452"/><stop offset=".5" stop-color="#2e203c"/><stop offset="1" stop-color="#1b1225"/></radialGradient>
+    <linearGradient id="metal" x1="208" y1="247" x2="641" y2="616" gradientUnits="userSpaceOnUse"><stop stop-color="#e3c6ff"/><stop offset=".24" stop-color="#b080d7"/><stop offset=".46" stop-color="#f1e1ff"/><stop offset=".57" stop-color="#724a8d"/><stop offset=".76" stop-color="#d6b3f3"/><stop offset="1" stop-color="#9a67c0"/></linearGradient>
+    <linearGradient id="edge" x1="200" y1="250" x2="600" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#e8c8ff"/><stop offset=".5" stop-color="#b77de6"/><stop offset="1" stop-color="#613d7b"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" stroke="#dfc1f4" stroke-opacity=".07"/></pattern>
+    <filter id="shadow" x="-60%" y="-50%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".07"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v880H0z"/>
+  <path fill="url(#grid)" d="M0 0h800v880H0z"/>
+  <g stroke="#bf94dd" stroke-opacity=".13"><circle cx="399" cy="433" r="315"/><circle cx="399" cy="433" r="250"/><path d="M0 433h800M399 0v880" stroke-dasharray="3 10"/></g>
+  <ellipse cx="428" cy="609" rx="189" ry="35" fill="#090210" opacity=".7" filter="url(#shadow)"/>
+  <g transform="translate(400 430) rotate(-13) translate(-400 -430)">
+    <path d="M240 228h140c147 0 221 80 221 204S527 637 380 637H240V228Zm107 95v219h37c72 0 111-37 111-110s-39-109-111-109h-37Z" fill="#66417c" transform="translate(14 16)"/>
+    <path d="M240 228h140c147 0 221 80 221 204S527 637 380 637H240V228Zm107 95v219h37c72 0 111-37 111-110s-39-109-111-109h-37Z" fill="url(#metal)" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M245 233h134c142 0 217 77 217 199" stroke="#f6eaff" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M348 540h37c70 0 108-35 109-107" stroke="#68427e" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-27 400 440)"><ellipse cx="400" cy="440" rx="328" ry="115" stroke="#e5ccfa" stroke-opacity=".45" stroke-width="1.4"/><circle cx="719" cy="467" r="7" fill="#bf8cf5"/><circle cx="81" cy="414" r="3" fill="#d7b5ee"/></g>
+  <path d="M80 186v24m-12-12h24M680 682v17m-8.5-8.5h17" stroke="#e0c6f0" stroke-opacity=".6"/>
+  <path fill="transparent" filter="url(#grain)" d="M0 0h800v880H0z"/>
+</svg>
