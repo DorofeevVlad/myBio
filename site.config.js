@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
   links: [
     {
       title: "Telegram",
-      description: "Больше личного. Ближе к тебе.",
+      description: "Больше обо мне в telegram",
       label: "НАЧНЁМ ОТСЮДА",
       icon: "telegram",
       url: "https://t.me/vlatt_love",
@@ -33,7 +33,7 @@ window.SITE_CONFIG = {
     },
     {
       title: "Instagram",
-      description: "Моменты, которые хочется сохранить",
+      description: "Больше обо мне в instagram",
       label: "ФОТО И СТОРИС",
       icon: "instagram",
       url: "https://www.instagram.com/vllad.dorofeev?cnvx=MXUyMzlpb2J2eHQ5eA%3D%3D&utm_source=qr",
