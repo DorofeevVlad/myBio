@@ -6,8 +6,7 @@
 window.SITE_CONFIG = {
   name: "Dorofeev",
   handle: "@dorofeev",
-  bio: "Здесь чуть больше меня.\nРад, что ты заглянул.",
-  intro: "Соцсети, контент и немного личного.\nВыбирай, где увидимся.",
+  bio: "Больше обо мне",
 
   // Необязательно: положите свои изображения в папку assets и укажите путь.
   // Например: avatar: "assets/avatar.jpg", cover: "assets/my-cover.jpg".
@@ -37,7 +36,19 @@ window.SITE_CONFIG = {
       label: "ФОТО И СТОРИС",
       icon: "instagram",
       url: "https://www.instagram.com/vllad.dorofeev?cnvx=MXUyMzlpb2J2eHQ5eA%3D%3D&utm_source=qr",
-    }
+    },
+    {
+      title: "Threads",
+      description: "@vllad.dorofeev",
+      icon: "globe",
+      url: "https://www.threads.com/@vllad.dorofeev?igshid=NTc4MTIwNjQ2YQ==",
+    },
+    {
+      title: "TikTok",
+      description: "@dorofeev505",
+      icon: "tiktok",
+      url: "https://www.tiktok.com/@dorofeev505",
+    },
   ],
 
   contact: {

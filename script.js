@@ -36,15 +36,9 @@
   }
 
   const name = config.name || "Dorofeev";
-  const title = $("profile-name");
-  title.replaceChildren(document.createTextNode(name));
-  const dot = document.createElement("span");
-  dot.className = "name-dot";
-  dot.textContent = ".";
-  title.append(dot);
+  setText("profile-name", name.toUpperCase());
   setText("profile-handle", config.handle);
   setText("profile-bio", config.bio);
-  setText("intro-copy", config.intro);
   setText("avatar-letter", config.initials || name.charAt(0));
   setText("footer-name", `© ${new Date().getFullYear()} ${name}`);
   document.title = `${name} – все ссылки`;
