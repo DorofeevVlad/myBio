@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
       description: "Больше обо мне в instagram",
       label: "ФОТО И СТОРИС",
       icon: "instagram",
-      url: "https://www.instagram.com/vllad.dorofeev?cnvx=MXUyMzlpb2J2eHQ5eA%3D%3D&utm_source=qr",
+      url: "https://www.instagram.com/vllatt.dorofeev?jplx=MXUyMzlpb2J2eHQ5eA%3D%3D&utm_source=qr",
     },
     {
       title: "Threads",
